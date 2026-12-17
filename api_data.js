@@ -53,7 +53,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -185,7 +185,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -300,7 +300,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -448,7 +448,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -597,7 +597,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -718,7 +718,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -834,7 +834,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -945,7 +945,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -1091,7 +1091,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -1221,7 +1221,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -1340,7 +1340,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -1477,7 +1477,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -1601,7 +1601,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -1753,7 +1753,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -1859,7 +1859,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -2003,7 +2003,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -2136,7 +2136,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -2403,7 +2403,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -2497,7 +2497,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -2608,7 +2608,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -2728,7 +2728,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -2859,7 +2859,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -2966,7 +2966,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       },
@@ -3115,7 +3115,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -3263,7 +3263,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -3429,7 +3429,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -3563,7 +3563,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -3684,7 +3684,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -3831,7 +3831,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -3957,7 +3957,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -4108,7 +4108,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -4227,7 +4227,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -4449,7 +4449,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -4600,7 +4600,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -4749,7 +4749,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -4985,7 +4985,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -5131,7 +5131,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
@@ -5295,7 +5295,7 @@ define({ "api": [
             "type": "string[]",
             "optional": false,
             "field": "images",
-            "description": "<p>The image URL(s) to process</p>"
+            "description": "<p>The image URL(s) to process. Each image can be up to 16 MB and at most 100 megapixels (for animations, all frames together)</p>"
           }
         ]
       }
